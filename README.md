@@ -25,14 +25,14 @@ To backup open source codes.
  [nvim@blink.cmp][]                   | [v1][nvim@blink.cmp#v1]                             | e0d51adba95174760e2e1454fe39543d96194118
  [nvim@blink.compat][]                | [main][nvim@blink.compat#main]                      | 1454f14a8d855a578ceeba77c62538fa1459a67c
  [nvim@blink.indent][]                | [main][nvim@blink.indent#main]                      | 2e9c9768affeaf3a48b2dc329eb59763012f79f6
- [nvim@blink.lib][]                   | [main][nvim@blink.lib#main]                         | 5c8115d95a46aaaf5097fb375d9ef934de0da8d4
+ [nvim@blink.lib][]                   | [main][nvim@blink.lib#main]                         | e53ebc7dbb1794c97788c85c7c6100c0403ff586
  [nvim@blink.pairs][]                 | [v0.5.0][nvim@blink.pairs#v0.5.0]                   | 4e43012356d33a26f69eae475f746fbe9f325f44
  [nvim@ccc.nvim][]                    | [main][nvim@ccc.nvim#main]                          | 9d1a256e006decc574789dfc7d628ca11644d4c2
  [nvim@cmp-buffer][]                  | [main][nvim@cmp-buffer#main]                        | b74fab3656eea9de20a9b8116afa3cfc4ec09657
  [nvim@cmp-luasnip][]                 | [master][nvim@cmp-luasnip#master]                   | 98d9cb5c2c38532bd9bdb481067b20fea8f32e90
  [nvim@cmp-nvim-lsp][]                | [main][nvim@cmp-nvim-lsp#main]                      | a8912b88ce488f411177fc8aed358b04dc246d7b
  [nvim@cmp-path][]                    | [main][nvim@cmp-path#main]                          | c6635aae33a50d6010bf1aa756ac2398a2d54c32
- [nvim@conform.nvim][]                | [master][nvim@conform.nvim#master]                  | 3b3a6a296e1bb25ae31d7f41db53be7913a3ed82
+ [nvim@conform.nvim][]                | [master][nvim@conform.nvim#master]                  | d016443b1275c990cb7b278777e1129ee403191f
  [nvim@copilot-cmp][]                 | [master][nvim@copilot-cmp#master]                   | 15fc12af3d0109fa76b60b5cffa1373697e261d1
  [nvim@copilot.lua][]                 | [master][nvim@copilot.lua#master]                   | 3cd5086c28c5769f5db147721f457a3e081de254
  [nvim@copilot-chat.nvim][]           | [main][nvim@copilot-chat.nvim#main]                 | 55f2162c36901224e22ff8424fd60ecef670b8fc
@@ -40,7 +40,7 @@ To backup open source codes.
  [nvim@dressing.nvim][]               | [master][nvim@dressing.nvim#master]                 | 3a45525bb182730fe462325c99395529308f431e
  [nvim@flash.nvim][]                  | [main][nvim@flash.nvim#main]                        | 5f0f270fdc7c5b0c21d903ee85b9cb06f2ac636a
  [nvim@friendly-snippets][]           | [main][nvim@friendly-snippets#main]                 | 7a1c9f7897a4eb078b157a04c7af81e5869215b1
- [nvim@gitsigns.nvim][]               | [main][nvim@gitsigns.nvim#main]                     | 68ba77c0a12f4b9527fa74fb6be9a34358a88bf3
+ [nvim@gitsigns.nvim][]               | [main][nvim@gitsigns.nvim#main]                     | af9d944f1975414b5642cc189fb80af65f04d547
  [nvim@img-clip.nvim][]               | [main][nvim@img-clip.nvim#main]                     | 5ff183655ad98b5fc50c55c66540375bbd62438c
  [nvim@indent-blankline.nvim][]       | [master][nvim@indent-blankline.nvim#master]         | 005b56001b2cb30bfa61b7986bc50657816ba4ba
  [nvim@lazy.nvim][]                   | [main][nvim@lazy.nvim#main]                         | 306a05526ada86a7b30af95c5cc81ffba93fef97
@@ -62,25 +62,25 @@ To backup open source codes.
  [nvim@nui.nvim][]                    | [main][nvim@nui.nvim#main]                          | de740991c12411b663994b2860f1a4fd0937c130
  [nvim@nvim-cmp][]                    | [main][nvim@nvim-cmp#main]                          | b5311ab3ed9c846b585c0c15b7559be131ec4be9
  [nvim@nvim-colorizer.lua][]          | [master][nvim@nvim-colorizer.lua#master]            | 4acf88d31b3a7a1a7f31e9c30bf2b23c6313abdb
- [nvim@nvim-dap][]                    | [master][nvim@nvim-dap#master]                      | cfa2d58f4537aca6ca83e2de1a0d9f1491121264
+ [nvim@nvim-dap][]                    | [master][nvim@nvim-dap#master]                      | 844fb68fb8716fb85e68e133668f4f195ac7aa5f
  [nvim@nvim-dap-python][]             | [master][nvim@nvim-dap-python#master]               | 1808458eba2b18f178f990e01376941a42c7f93b
  [nvim@nvim-dap-ui][]                 | [master][nvim@nvim-dap-ui#master]                   | cc9dd33aade7f20bae414d0cba163bc60d4d4b43
  [nvim@nvim-dap-virtual-text][]       | [master][nvim@nvim-dap-virtual-text#master]         | fbdb48c2ed45f4a8293d0d483f7730d24467ccb6
- [nvim@nvim-lint][]                   | [master][nvim@nvim-lint#master]                     | 6bf29b9dbdad60b38b489b23309c22ba6d4c915a
- [nvim@nvim-lspconfig][]              | [master][nvim@nvim-lspconfig#master]                | 06aa01dd2fbc5ae0b0da17789c04d1a2c793e731
+ [nvim@nvim-lint][]                   | [master][nvim@nvim-lint#master]                     | 232133d6aac0863e839abd81260c37da4c03f051
+ [nvim@nvim-lspconfig][]              | [master][nvim@nvim-lspconfig#master]                | 6658acf2ccc5234cc779207df69e0c82abb6b5f4
  [nvim@nvim-nio][]                    | [master][nvim@nvim-nio#master]                      | edcc181a875301dd21840189aa2f2f9ad69fc172
  [nvim@nvim-notify][]                 | [master][nvim@nvim-notify#master]                   | a22f5d7ac511c2df2fd3290a9f04c48d5a822e2e
  [nvim@nvim-snippets][]               | [main][nvim@nvim-snippets#main]                     | 56b4052f71220144689caaa2e5b66222ba5661eb
  [nvim@telescope.nvim][]              | [master][nvim@telescope.nvim#master]                | b4da76be54691e854d3e0e02c36b0245f945c2c7
  [nvim@nvim-tmux-navigation][]        | [main][nvim@nvim-tmux-navigation#main]              | 4898c98702954439233fdaf764c39636681e2861
- [nvim@nvim-treesitter][]             | [main][nvim@nvim-treesitter#main]                   | d3b72927d068ca6d30a7e2abf2eea660a14414a9
- [nvim@nvim-treesitter-context][]     | [master][nvim@nvim-treesitter-context#master]       | 67f432e59ebddc2a65535b81750cb68e73d11e01
+ [nvim@nvim-treesitter][]             | [main][nvim@nvim-treesitter#main]                   | 194492ac65136f5ad94e1815624cc8c2c59851c1
+ [nvim@nvim-treesitter-context][]     | [master][nvim@nvim-treesitter-context#master]       | 020b45f4e7ae427bbd1f2379079c13b34319fd3b
  [nvim@nvim-treesitter-textobjects][] | [main][nvim@nvim-treesitter-textobjects#main]       | 5c7b0263797dfd1bd6202f2b219f3b53a80b2187
  [nvim@nvim-window-picker][]          | [main][nvim@nvim-window-picker#main]                | 41cfaa428577c53552200a404ae9b3a0b5719706
  [nvim@plenary.nvim][]                | [master][nvim@plenary.nvim#master]                  | b9fd5226c2f76c951fc8ed5923d85e4de065e509
  [nvim@render-markdown.nvim][]        | [main][nvim@render-markdown.nvim#main]              | d0eec75532054052517b493f70d9e804fb40a35c
- [nvim@schema-store.nvim][]           | [main][nvim@schema-store.nvim#main]                 | 2f2e148685edd0ad9045b652ae0ce6a94bc94a4a
- [nvim@sidekick.nvim][]               | [main][nvim@sidekick.nvim#main]                     | 3d80a47e6375f6d647c9695d3afea6fa1b3275df
+ [nvim@schema-store.nvim][]           | [main][nvim@schema-store.nvim#main]                 | 0cb3bd8fb50772b568e1bb175e893ebf77571876
+ [nvim@sidekick.nvim][]               | [main][nvim@sidekick.nvim#main]                     | e22f2d19e06440123ef03060952eae1b9a3e66d5
  [nvim@smear-cursor.nvim][]           | [main][nvim@smear-cursor.nvim#main]                 | 3879bc2eb4a2a07a8637256fe33cc4484a23a813
  [nvim@trouble.nvim][]                | [main][nvim@trouble.nvim#main]                      | 76030c5542c5d132aeeb467ca0ab370f3f79a697
  [nvim@vim-illuminate][]              | [master][nvim@vim-illuminate#master]                | b5713e6ca3f627b46968386d6d3f24d374d3cb17

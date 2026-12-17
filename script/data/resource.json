@@ -30,7 +30,7 @@
   "nvim@blink.lib": {
     "remote": "https://github.com/Saghen/blink.lib",
     "branch": "main",
-    "commit": "5c8115d95a46aaaf5097fb375d9ef934de0da8d4"
+    "commit": "e53ebc7dbb1794c97788c85c7c6100c0403ff586"
   },
   "nvim@blink.pairs": {
     "remote": "https://github.com/Saghen/blink.pairs",
@@ -70,7 +70,7 @@
   "nvim@conform.nvim": {
     "remote": "https://github.com/stevearc/conform.nvim",
     "branch": "master",
-    "commit": "3b3a6a296e1bb25ae31d7f41db53be7913a3ed82"
+    "commit": "d016443b1275c990cb7b278777e1129ee403191f"
   },
   "nvim@copilot-cmp": {
     "remote": "https://github.com/zbirenbaum/copilot-cmp",
@@ -114,7 +114,7 @@
   "nvim@gitsigns.nvim": {
     "remote": "https://github.com/lewis6991/gitsigns.nvim",
     "branch": "main",
-    "commit": "68ba77c0a12f4b9527fa74fb6be9a34358a88bf3"
+    "commit": "af9d944f1975414b5642cc189fb80af65f04d547"
   },
   "nvim@img-clip.nvim": {
     "remote": "https://github.com/HakonHarnes/img-clip.nvim",
@@ -234,7 +234,7 @@
   "nvim@nvim-dap": {
     "remote": "https://github.com/mfussenegger/nvim-dap",
     "branch": "master",
-    "commit": "cfa2d58f4537aca6ca83e2de1a0d9f1491121264"
+    "commit": "844fb68fb8716fb85e68e133668f4f195ac7aa5f"
   },
   "nvim@nvim-dap-python": {
     "remote": "https://github.com/mfussenegger/nvim-dap-python",
@@ -254,12 +254,12 @@
   "nvim@nvim-lint": {
     "remote": "https://github.com/mfussenegger/nvim-lint",
     "branch": "master",
-    "commit": "6bf29b9dbdad60b38b489b23309c22ba6d4c915a"
+    "commit": "232133d6aac0863e839abd81260c37da4c03f051"
   },
   "nvim@nvim-lspconfig": {
     "remote": "https://github.com/neovim/nvim-lspconfig",
     "branch": "master",
-    "commit": "06aa01dd2fbc5ae0b0da17789c04d1a2c793e731"
+    "commit": "6658acf2ccc5234cc779207df69e0c82abb6b5f4"
   },
   "nvim@nvim-nio": {
     "remote": "https://github.com/nvim-neotest/nvim-nio",
@@ -293,12 +293,12 @@
   "nvim@nvim-treesitter": {
     "remote": "https://github.com/nvim-treesitter/nvim-treesitter",
     "branch": "main",
-    "commit": "d3b72927d068ca6d30a7e2abf2eea660a14414a9"
+    "commit": "194492ac65136f5ad94e1815624cc8c2c59851c1"
   },
   "nvim@nvim-treesitter-context": {
     "remote": "https://github.com/nvim-treesitter/nvim-treesitter-context",
     "branch": "master",
-    "commit": "67f432e59ebddc2a65535b81750cb68e73d11e01"
+    "commit": "020b45f4e7ae427bbd1f2379079c13b34319fd3b"
   },
   "nvim@nvim-treesitter-textobjects": {
     "remote": "https://github.com/nvim-treesitter/nvim-treesitter-textobjects",
@@ -325,12 +325,12 @@
   "nvim@schema-store.nvim": {
     "remote": "https://github.com/b0o/SchemaStore.nvim",
     "branch": "main",
-    "commit": "2f2e148685edd0ad9045b652ae0ce6a94bc94a4a"
+    "commit": "0cb3bd8fb50772b568e1bb175e893ebf77571876"
   },
   "nvim@sidekick.nvim": {
     "remote": "https://github.com/folke/sidekick.nvim",
     "branch": "main",
-    "commit": "3d80a47e6375f6d647c9695d3afea6fa1b3275df"
+    "commit": "e22f2d19e06440123ef03060952eae1b9a3e66d5"
   },
   "nvim@smear-cursor.nvim": {
     "remote": "https://github.com/sphamba/smear-cursor.nvim",
